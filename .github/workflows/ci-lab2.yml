@@ -1,4 +1,4 @@
-name: python-setup-testing-dev
+name: python-setup-testing-dev-latest
 
 on:
   push:
